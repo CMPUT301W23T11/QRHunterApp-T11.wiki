@@ -8,3 +8,21 @@
 | Keeps list of users that have scanned this QR code | MapActivity  |
 | Keeps score of the QR code |   |
 | Keeps geolocation of the QR code |   |
+
+## Player
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+| Keeps list of collected QR codes | QRCode|
+| Keeps username and password identification | ProfileActivity|
+| Keeps privacy settings| SettingsActivity|
+| Keeps contact information| Login RegistrationActivity|
+| Keeps total score of QR codes| |
+| Keeps total number of QR codes scanned| |
+
+## QRCodeViewActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+| Keeps total score of QR codes| |
+| | |
+| | |
+| | |
