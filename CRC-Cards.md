@@ -31,9 +31,20 @@
 | Displays list of comments| |
 
 
-## QRCodeViewActivity
+## CameraActivity
 |Responsibilities| Collaborators |
 | ------------- | ------------- |
-| | |
+|Scans QR code | QR code|
+|Hashes QR code |Player |
+|Includes Alert Dialog that asks user whether they want to take photo of surrounding | |
+|Includes Alert Dialog that asks user whether they want to include geolocation (maybe?) | |
+|Creates new QR code object for user | |
+|Takes photo of surroundings | |
+
+
+## ProfileActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Display username | |
 | | |
 | | |
