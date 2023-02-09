@@ -22,7 +22,18 @@
 ## QRCodeViewActivity
 |Responsibilities| Collaborators |
 | ------------- | ------------- |
-| Keeps total score of QR codes| |
+|Displays name of QR code |QRCode |
+|Displays visual representation of QR code |Player |
+| Displays photo of associated object or location| |
+|Displays geographic location of QR code | |
+|Has delete button | |
+| Has add comment button| |
+| Displays list of comments| |
+
+
+## QRCodeViewActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
 | | |
 | | |
 | | |
