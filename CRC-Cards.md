@@ -45,6 +45,41 @@
 ## ProfileActivity
 |Responsibilities| Collaborators |
 | ------------- | ------------- |
-|Display username | |
-| | |
-| | |
+|Display username | QRCodeViewActivity|
+|Display user’s QR codes in a scrollable list that can be sorted |QRCode |
+|Show sum of scores of QR codes | LeaderboardActivity|
+|Show total number of QR codes | SettingsActivity|
+
+
+## MapActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Show geo-locations of nearby QR codes on a map |QRCode |
+|Search for nearby QR codes using geo-location |QRCodeViewActivity |
+
+
+## LeaderboardActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Display ranked list of all players based on score | QRCodeViewActivity|
+|Show user’s estimated ranking |ProfileActivity |
+
+
+## SearchActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Take user input to search for other players |ProfileActivity |
+| |LeaderboardActivity |
+
+## LoginRegistrationActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Take user input to register a new player |Player |
+|Validate that inputted username and email are unique |(needs a database class?) |
+| Take user/device input to login an existing player| |
+
+## SettingsActivity
+|Responsibilities| Collaborators |
+| ------------- | ------------- |
+|Have an option to change privacy settings | Player|
+|Allow a user the option to logout |ProfileActivity |
