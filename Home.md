@@ -5,4 +5,4 @@ Welcome to the QRHunterApp-T11 wiki.
 
 [CRC cards](https://github.com/CMPUT301W23T11/QRHunterApp-T11/wiki/CRC-Cards)
 
-[UI Mockup and Storyboard]() (TBA)
+[UI Mockup and Storyboard]()
