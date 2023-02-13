@@ -63,6 +63,7 @@
 | ------------- | ------------- |
 |Display ranked list of all players based on score | QRCodeViewActivity|
 |Show user’s estimated ranking |ProfileActivity |
+| |Player |
 
 
 ## SearchActivity
