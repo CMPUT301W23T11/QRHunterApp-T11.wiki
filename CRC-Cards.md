@@ -75,7 +75,7 @@
 |Responsibilities| Collaborators |
 | ------------- | ------------- |
 |Take user input to register a new player |Player |
-|Validate that inputted username and email are unique |(needs a database class?) |
+|Validate that inputted username and email are unique | |
 | Take user/device input to login an existing player| |
 
 ## SettingsActivity
