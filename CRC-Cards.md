@@ -82,4 +82,5 @@
 |Responsibilities| Collaborators |
 | ------------- | ------------- |
 |Have an option to change privacy settings | Player|
-|Allow a user the option to logout |ProfileActivity |
+||ProfileActivity |
+||QRcode|
