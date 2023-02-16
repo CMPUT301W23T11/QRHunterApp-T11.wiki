@@ -8,6 +8,6 @@ Interim Tasks:
 
 -josh - QR code object + player object
 
--kristina - player profile 
+-kristina - player profile + toolbar 
 
 -daniel - map + misc. 
