@@ -38,10 +38,10 @@ Type issue here
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina | |
-| Aidan | Fixed Login/Registration layout, added primitive QR scanning|
+| Aidan | |
 | Afra | |
 | Daniel | |
-| Sarah | - type stuff here|
+| Sarah | |
 | Josh | |
 
 ### Issues to discuss in meeting
