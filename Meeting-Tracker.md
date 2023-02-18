@@ -34,6 +34,19 @@ Type issue here
 ## 20 February - 26 February
 ### Meeting date: 
 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | |
+| Aidan | Fixed Login/Registration layout, added primitive QR scanning|
+| Afra | |
+| Daniel | |
+| Sarah | - type stuff here|
+| Josh | |
+
+### Issues to discuss in meeting
+Type issue here
+
 ***
 
 ## 27 February - 5 March
