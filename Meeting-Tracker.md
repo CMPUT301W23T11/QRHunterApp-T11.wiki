@@ -20,7 +20,7 @@
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina | |
-| Aiden | |
+| Aidan | Fixed Login/Registration layout, added primitive QR scanning|
 | Afra | |
 | Daniel | |
 | Sarah | - type stuff here|
