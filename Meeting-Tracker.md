@@ -6,8 +6,25 @@
 
 
 ***
-## Meeting date:
+## Meeting date: 
 
-Team member notes:
+### Notes from the previous meeting (2/17/2023)
+- Commit changes to your git branch often (Not to main)
+- Can use either activities or fragments, could use activities for each option on the toolbar, or only one activity and multiple fragments
+- Must keep track of meeting notes in detail from now own
+- Now must keep track of individual team member progress - make notes on what work was done each week and what user story(s) are being worked on
+- By the deadline, at least half of the user stories must be complete
 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | |
+| Aiden | |
+| Afra | |
+| Daniel | |
+| Sarah | - type stuff here|
+| Josh | |
+
+### Issues to discuss in meeting
+Type issue here
  
