@@ -6,3 +6,5 @@ Welcome to the QRHunterApp-T11 wiki.
 [CRC cards](https://github.com/CMPUT301W23T11/QRHunterApp-T11/wiki/CRC-Cards)
 
 [UI Mockup and Storyboard](https://github.com/CMPUT301W23T11/QRHunterApp-T11/wiki/UI-Mockup-and-Storyboard)
+
+[Meeting Tracker](https://github.com/CMPUT301W23T11/QRHunterApp-T11/wiki/Meeting-Tracker)
