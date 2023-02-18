@@ -8,7 +8,6 @@
 ***
 ## Meeting date:
 
-| # Aiden | # Afra | # Sarah |
-| # Kristina | # Daniel | # Josh |
+Team member notes:
 
  
