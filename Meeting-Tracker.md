@@ -6,7 +6,8 @@
 
 
 ***
-## Meeting date: 
+## 13 February - 19 February
+### Meeting date: 
 
 ### Notes from the previous meeting (2/17/2023)
 - Commit changes to your git branch often (Not to main)
@@ -27,4 +28,14 @@
 
 ### Issues to discuss in meeting
 Type issue here
- 
+
+
+***
+## 20 February - 26 February
+### Meeting date: 
+
+***
+
+## 27 February - 5 March
+### Meeting date: 
+
