@@ -6,7 +6,7 @@
 
 
 ***
-## 13 February - 19 February
+## 10 February - 17 February
 ### Meeting date: 
 
 ### Notes from the previous meeting (2/17/2023)
