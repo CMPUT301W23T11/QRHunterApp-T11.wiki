@@ -26,7 +26,7 @@
 | Sarah | - type stuff here|
 | Josh | |
 
-### Issues to discuss in meeting
+### Issues to discuss in upcoming meeting:
 Type issue here
 
 
@@ -44,7 +44,7 @@ Type issue here
 | Sarah | |
 | Josh | |
 
-### Issues to discuss in meeting
+### Issues to discuss in upcoming meeting:
 Type issue here
 
 ***
