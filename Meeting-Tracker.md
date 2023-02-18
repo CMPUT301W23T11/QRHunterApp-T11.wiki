@@ -6,7 +6,7 @@
 
 
 ***
-## 10 February - 17 February
+## 10 February - 16 February
 ### Meeting date: 
 
 ### Notes from the previous meeting (2/17/2023)
@@ -31,7 +31,7 @@ Type issue here
 
 
 ***
-## 20 February - 26 February
+## 17 February - 23 February
 ### Meeting date: 
 
 ### Team member notes:
@@ -49,6 +49,12 @@ Type issue here
 
 ***
 
-## 27 February - 5 March
+## 24 February - 2 March
 ### Meeting date: 
+
+***
+
+## 3 March - 9 March
+### Meeting date: 
+
 
