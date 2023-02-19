@@ -24,7 +24,7 @@
 | Afra | |
 | Daniel | |
 | Sarah | - type stuff here|
-| Josh | |
+| Josh | Working on hashfunction|
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
