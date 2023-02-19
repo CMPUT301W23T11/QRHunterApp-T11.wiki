@@ -42,7 +42,7 @@ Type issue here
 | Afra | |
 | Daniel | |
 | Sarah | |
-| Josh | |
+| Josh | Working on hashfunction|
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
