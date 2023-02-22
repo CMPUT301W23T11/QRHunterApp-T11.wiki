@@ -19,7 +19,7 @@
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina | |
+| Kristina |Created toolbar and some project fragments |
 | Aidan | Fixed Login/Registration layout, added primitive QR scanning|
 | Afra | |
 | Daniel | |
@@ -37,7 +37,7 @@ Type issue here
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina | |
+| Kristina |Edited the toolbar function and edited the look of the profile page |
 | Aidan | |
 | Afra | |
 | Daniel | |
