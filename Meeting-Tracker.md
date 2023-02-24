@@ -37,7 +37,8 @@ Type issue here
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina |Edited the toolbar function and edited the look of the profile page |
+| Kristina |- Edited the toolbar function and edited the look of the profile page
+- Sorted product backlog between PP3 and PP4 |
 | Aidan | |
 | Afra | |
 | Daniel | |
