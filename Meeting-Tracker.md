@@ -22,7 +22,7 @@
 | Kristina |Created toolbar and some project fragments |
 | Aidan | Fixed Login/Registration layout, added primitive QR scanning|
 | Afra | |
-| Daniel | |
+| Daniel | Setup Google maps, working on implementation|
 | Sarah | - type stuff here|
 | Josh | Working on hashfunction|
 
