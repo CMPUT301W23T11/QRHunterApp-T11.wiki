@@ -19,32 +19,30 @@
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina | |
-| Aidan ||
-| Afra | |
-| Daniel ||
-| Sarah ||
-| Josh | |
-
-### Issues to discuss in upcoming meeting:
-Type issue here
-
-
-***
-## 17 February - 23 February
-### Meeting date: 
-
-### Team member notes:
-
-| Member Name | Description of progress made this week |
-| ------------- | ------------- |
 | Kristina |Created toolbar and some project fragments |
 | Aidan | Fixed Login/Registration layout, added primitive QR scanning|
 | Afra | |
 | Daniel | Setup Google maps, working on implementation|
 | Sarah | Worked on QR code object (point calculation and unique image)|
 | Josh | Working on hashfunction|
+| Member Name | Description of progress made this week |
 
+### Issues to discuss in upcoming meeting:
+Type issue here
+
+***
+## 17 February - 23 February
+### Meeting date: 
+
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | |
+| Aidan ||
+| Afra | |
+| Daniel ||
+| Sarah ||
+| Josh | |
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
