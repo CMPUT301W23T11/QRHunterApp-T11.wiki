@@ -64,6 +64,9 @@ Type issue here
 | Sarah | Working on QRcode view dialog and comments|
 | Josh | Working on hashfunction|
 
+### Issues to discuss in upcoming meeting:
+1. New meeting time
+
 ***
 
 ## 3 March - 9 March
