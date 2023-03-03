@@ -62,7 +62,7 @@ Type issue here
 | Afra | |
 | Daniel | |
 | Sarah | Working on QRcode view dialog and comments|
-| Josh | Working on hashfunction|
+| Josh | implemented hashfunction |
 
 ### Issues to discuss in upcoming meeting:
 1. New meeting time
