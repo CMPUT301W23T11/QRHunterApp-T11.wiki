@@ -19,12 +19,12 @@
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina |Created toolbar and some project fragments |
-| Aidan | Fixed Login/Registration layout, added primitive QR scanning|
+| Kristina | |
+| Aidan ||
 | Afra | |
-| Daniel | Setup Google maps, working on implementation|
-| Sarah | - type stuff here|
-| Josh | Working on hashfunction|
+| Daniel ||
+| Sarah ||
+| Josh | |
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
@@ -35,14 +35,16 @@ Type issue here
 ### Meeting date: 
 
 ### Team member notes:
+
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina |Edited the toolbar function and edited the look of the profile page and sorted Product backlog between PP3 and PP4|
-| Aidan | |
+| Kristina |Created toolbar and some project fragments |
+| Aidan | Fixed Login/Registration layout, added primitive QR scanning|
 | Afra | |
-| Daniel | |
-| Sarah | |
+| Daniel | Setup Google maps, working on implementation|
+| Sarah | Worked on QR code object (point calculation and unique image)|
 | Josh | Working on hashfunction|
+
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
@@ -50,7 +52,17 @@ Type issue here
 ***
 
 ## 24 February - 2 March
-### Meeting date: 
+### Meeting date: 3/3/2023
+### Team member notes:
+
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina |Edited the toolbar function and edited the look of the profile page and sorted Product backlog between PP3 and PP4|
+| Aidan | |
+| Afra | |
+| Daniel | |
+| Sarah | Working on QRcode view dialog and comments|
+| Josh | Working on hashfunction|
 
 ***
 
