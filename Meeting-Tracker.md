@@ -56,7 +56,7 @@ Type issue here
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina |Edited the toolbar function and edited the look of the profile page and sorted Product backlog between PP3 and PP4|
-| Aidan | Added prompt for photo of object/location and implemented photo-taking via CameraX. Added photo uploading to firebase; the image file is put in storage, and the image data is stored in a collection on the DB. |
+| Aidan | Added prompt for photo of object/location and implemented photo-taking via CameraX. Added photo uploading to firebase; the image file is put in storage, and the image data is stored in a collection on the DB. Created doc comments for those related classes. |
 | Afra | |
 | Daniel | Got location permissions for google maps and zooms in on current location|
 | Sarah | Working on QRcode view dialog, comments, and finished the QR code object's point calculation and unique image (for now)|
