@@ -31,7 +31,7 @@
 Type issue here
 
 ***
-## 17 February - 23 February
+## 17 February - 23 February READING WEEK
 ### Meeting date: 
 
 ### Team member notes:
