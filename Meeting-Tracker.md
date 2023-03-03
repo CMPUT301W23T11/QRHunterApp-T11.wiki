@@ -59,7 +59,7 @@ Type issue here
 | Aidan | |
 | Afra | |
 | Daniel | |
-| Sarah | Working on QRcode view dialog and comments|
+| Sarah | Working on QRcode view dialog, comments, and the QR code object (point calculation and unique image)|
 | Josh | implemented hashfunction |
 
 ### Issues to discuss in upcoming meeting:
