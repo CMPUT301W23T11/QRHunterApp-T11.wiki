@@ -3,6 +3,7 @@
 | 02/07/2023 | Discussed project part 2 and split roles  |
 | 02/09/2023 | Met with Kseniia during lab meeting |
 | 02/13/2023 | Met with group on discord to split up work |
+| 03/03/2023 | Met with Mason and discussed project progress |
 
 
 ***
@@ -51,6 +52,13 @@ Type issue here
 
 ## 24 February - 2 March
 ### Meeting date: 3/3/2023
+- Discussed about trying to set up a dev branch for future use
+- Try to appoint people to user stories and can add backlogs of other tasks that need to be done
+- Make sure that server connectivity is done by the half-way point
+
+- Will have the next meeting early during lab time, will leave to another room if the demo is going on for too long
+- After next week, there will be no more demos so the rest of the meetings will be during lab time
+
 ### Team member notes:
 
 | Member Name | Description of progress made this week |
