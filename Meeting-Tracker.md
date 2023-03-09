@@ -78,4 +78,14 @@ Type issue here
 ## 3 March - 9 March
 ### Meeting date: 
 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | |
+| Aidan | Added prompt for sharing geolocation. Fixed storage access permissions for before and after android 11.0.
+Added returnToProfile() function to fix bug where user could not immediately another QR code.|
+| Afra | |
+| Daniel ||
+| Sarah ||
+| Josh | |
 
