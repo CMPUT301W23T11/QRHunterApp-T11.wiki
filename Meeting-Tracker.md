@@ -81,7 +81,7 @@ Type issue here
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina | |
+| Kristina | Updated the toolbar and the colour scheme for the project|
 | Aidan | Added prompt for sharing geolocation. Fixed storage access permissions for before and after android 11.0. Added returnToProfile() function to fix bug where user could not immediately add another QR code.|
 | Afra | |
 | Daniel ||
