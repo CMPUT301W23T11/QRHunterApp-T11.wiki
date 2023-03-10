@@ -84,7 +84,7 @@ Type issue here
 | Kristina | Updated the toolbar and the colour scheme for the project|
 | Aidan | Added prompt for sharing geolocation. Fixed storage access permissions for before and after android 11.0. Added returnToProfile() function to fix bug where user could not immediately add another QR code.|
 | Afra | |
-| Daniel ||
+| Daniel | Added permission check for location and got the GPS coordinates during when adding a new qr code. Tweaked the map class.|
 | Sarah |QRcode view and Comments have been added to the project but are not yet accessible for users. Added uniqueName method to QRCode class (bugged?) Helped fix Login/Registration issue with Afra, currently working on adding photos to the QRcode object in the db and then retrieving them to an image view. Need to write tests soon. 
 | Josh | |
 
