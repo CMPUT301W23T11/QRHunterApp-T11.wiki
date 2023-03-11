@@ -3,7 +3,8 @@
 | 02/07/2023 | Discussed project part 2 and split roles  |
 | 02/09/2023 | Met with Kseniia during lab meeting |
 | 02/13/2023 | Met with group on discord to split up work |
-| 03/03/2023 | Met with Mason and discussed project progress |
+| 03/03/2023 | Met online with Mason and discussed project progress |
+| 03/09/2023 | Met in person with Mason and discussed progress |
 
 
 ***
@@ -77,7 +78,12 @@ Type issue here
 
 ## 3 March - 9 March
 ### Meeting date: 3/9/23
-
+- See about changing the way the location and pictures are added to the QR Codes collection
+- Get rid of the registration screen
+- Will continue to have our next meetings during normal lab time
+- See about setting QR codes unique based on hash and location 
+- Make sure to not procrastinate to have good workflow
+ 
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
