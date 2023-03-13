@@ -115,7 +115,7 @@ Type issue here
 | Aidan | |
 | Afra | |
 | Daniel | |
-| Sarah | | 
+| Sarah | Made Profile tests (delete test fails always for unknown reason), helped Afra with profile Recyclerview, connected QR view dialog to item click in recyclerview, added comments in QR view, saved photo now displays in qr View, edited calculatePoints() and uniqueName() methods in qrCode, added javadoc comments.| 
 | Josh | |
 
 ### Issues to discuss in upcoming meeting:
