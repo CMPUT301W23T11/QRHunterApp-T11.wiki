@@ -119,5 +119,5 @@ Type issue here
 | Josh | |
 
 ### Issues to discuss in upcoming meeting:
-1. The way qrCodes are saved for users needs to be reworked in order to implement more multiplayer aspects. 
+1. The way qrCodes are saved for users needs to be reworked in order to implement multiplayer functionalities
 ***
