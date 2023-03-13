@@ -98,3 +98,19 @@ Type issue here
 Type issue here
 
 ***
+## 10 March - 16 March
+### Meeting date: 3/16/23
+ 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | Added users stats, and fixed small bugs. Edited the storyboard & UI mockup and UML|
+| Aidan | |
+| Afra | |
+| Daniel | |
+| Sarah | | 
+| Josh | |
+
+### Issues to discuss in upcoming meeting:
+Type issue here
+***
