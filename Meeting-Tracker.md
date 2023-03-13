@@ -99,6 +99,13 @@ Type issue here
 
 ***
 ## 10 March - 16 March
+
+### Small Meeting date: 3/11/23
+- Discussed plans for part 3 deadline
+- Made changes to product backlog based on what user stories were complete
+- Discussed bugs with adding Location
+-discussed reworking the login system
+
 ### Meeting date: 3/16/23
  
 ### Team member notes:
