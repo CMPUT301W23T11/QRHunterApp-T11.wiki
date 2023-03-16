@@ -111,7 +111,7 @@ Type issue here
 ### Team member notes:
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
-| Kristina | Added users stats, and fixed small bugs. Edited the storyboard & UI mockup and UML|
+| Kristina | Added users stats, and fixed small bugs. Edited the storyboard & UI mockup and UML - created a search fragment for future use|
 | Aidan | |
 | Afra | |
 | Daniel | |
