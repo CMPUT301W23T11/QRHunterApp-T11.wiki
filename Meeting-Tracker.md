@@ -92,7 +92,7 @@ Type issue here
 | Afra | |
 | Daniel | Added permission check for location and got the GPS coordinates during when adding a new qr code. Tweaked the map class.|
 | Sarah |QRcode view and Comments have been added to the project but are not yet accessible for users. Added uniqueName method to QRCode class (bugged?) Helped fix Login/Registration issue with Afra, currently working on adding photos to the QRcode object in the db and then retrieving them to an image view. Need to write tests soon. 
-| Josh | |
+| Josh | Added location attribute to QRCode class, Added functionality to insert QRCode objects into db, updated insert to include location from Daniel's location API|
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
@@ -116,7 +116,7 @@ Type issue here
 | Afra | |
 | Daniel | |
 | Sarah | Made Profile tests (delete test fails always for unknown reason), helped Afra with profile Recyclerview, connected QR view dialog to item click in recyclerview, added comments in QR view, saved photo now displays in qr View, edited calculatePoints() and uniqueName() methods in qrCode, added javadoc comments.| 
-| Josh | TODO: Create QR id to replace pure hash value as firebase QRCode key, Implement logic to check if hash already in db so it's not overwritten, come up with location radius uniqueness algie |
+| Josh | Added QRCode hash tests, documentation for QRCode class, created classes with attributes and methods for majority of UML class diagram|
 
 ### Issues to discuss in upcoming meeting:
 1. The way qrCodes are saved for users needs to be reworked in order to implement multiplayer functionalities
