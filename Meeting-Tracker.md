@@ -5,6 +5,8 @@
 | 02/13/2023 | Met with group on discord to split up work |
 | 03/03/2023 | Met online with Mason and discussed project progress |
 | 03/09/2023 | Met in person with Mason and discussed progress |
+| 03/11/2023 | Met with group in discord to discuss project progress |
+| 03/16/2023 | Met with Mason and demoed our project |
 
 
 ***
