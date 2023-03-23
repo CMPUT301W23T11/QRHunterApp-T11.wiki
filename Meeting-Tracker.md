@@ -123,3 +123,19 @@ Type issue here
 ### Issues to discuss in upcoming meeting:
 1. The way qrCodes are saved for users needs to be reworked in order to implement multiplayer functionalities
 ***
+
+## 17 March - 23 March
+### Meeting date: 3/23/23
+ 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | Updated users stats to work with new database structure, added search functionality to search fragment. |
+| Aidan | |
+| Afra | |
+| Daniel | |
+| Sarah | | 
+| Josh | |
+
+### Issues to discuss in upcoming meeting:
+Type issue here
