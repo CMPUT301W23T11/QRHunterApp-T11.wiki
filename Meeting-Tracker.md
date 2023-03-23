@@ -126,6 +126,7 @@ Type issue here
 
 ## 17 March - 23 March
 ### Meeting date: 3/23/23
+ - Make sure to not push to main
  
 ### Team member notes:
 | Member Name | Description of progress made this week |
