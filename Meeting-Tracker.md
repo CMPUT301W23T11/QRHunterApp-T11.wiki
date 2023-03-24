@@ -127,6 +127,8 @@ Type issue here
 ## 17 March - 23 March
 ### Meeting date: 3/23/23
  - Make sure to not push to main
+ - Have 1 min of setup then 5 min max to demo app during the lab
+ - Make sure to update your UML and other stuff
  
 ### Team member notes:
 | Member Name | Description of progress made this week |
