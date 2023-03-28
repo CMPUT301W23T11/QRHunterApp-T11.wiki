@@ -7,6 +7,8 @@
 | 03/09/2023 | Met in person with Mason and discussed progress |
 | 03/11/2023 | Met with group in discord to discuss project progress |
 | 03/16/2023 | Met with Mason and demoed our project |
+| 03/23/2023 | Met with Mason and discussed progress |
+| 03/27/2023 | Had a small meeting on discord to discuss what needs to be finished |
 
 
 ***
@@ -142,3 +144,10 @@ Type issue here
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
+
+***
+## 24 March - 30 March
+
+### Small Meeting date: 3/27/23
+- Discussed plans for part 4 deadline
+- decided to try to have all code done by the 1st
