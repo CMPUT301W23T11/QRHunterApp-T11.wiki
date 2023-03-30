@@ -151,3 +151,16 @@ Type issue here
 ### Small Meeting date: 3/27/23
 - Discussed plans for part 4 deadline
 - decided to try to have all code done by the 1st
+
+### Meeting date: 3/30/23
+ 
+ 
+### Team member notes:
+| Member Name | Description of progress made this week |
+| ------------- | ------------- |
+| Kristina | updated search to have working autocomplete, and edited settings to validate inputted email and add lowercase display names to the database |
+| Aidan | |
+| Afra | |
+| Daniel | |
+| Sarah | | 
+| Josh | |
