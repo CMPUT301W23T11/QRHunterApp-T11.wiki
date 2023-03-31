@@ -153,7 +153,8 @@ Type issue here
 - decided to try to have all code done by the 1st
 
 ### Meeting date: 3/30/23
- 
+ - use test coverage to see the amount of unit test coverage you have
+ - Good to have about 85% coverage
  
 ### Team member notes:
 | Member Name | Description of progress made this week |
