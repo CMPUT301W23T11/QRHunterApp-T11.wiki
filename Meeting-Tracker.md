@@ -118,7 +118,7 @@ Type issue here
 | Kristina | Added users stats, and fixed small bugs. Edited the storyboard & UI mockup and UML - created a search fragment for future use|
 | Aidan | |
 | Afra | |
-| Daniel | |
+| Daniel | Added searchbar for searching QR codes/locations, fixed permission bugs, part of the uml & javadoc comments|
 | Sarah | Made Profile tests (delete test fails always for unknown reason), helped Afra with profile Recyclerview, connected QR view dialog to item click in recyclerview, added comments in QR view, saved photo now displays in qr View, edited calculatePoints() and uniqueName() methods in qrCode, added javadoc comments.| 
 | Josh | Added QRCode hash tests, documentation for QRCode class, created classes with attributes and methods for majority of UML class diagram|
 
@@ -138,7 +138,7 @@ Type issue here
 | Kristina | Updated users stats to work with new database structure, added search functionality to search fragment. |
 | Aidan | |
 | Afra | |
-| Daniel | |
+| Daniel | Created custom markers and made the markers show on map, able to click and view markers on map.|
 | Sarah | | 
 | Josh | Wrote a function to calculate the distance between 2 points on earth and return if within or outside an input distance threshold |
 
