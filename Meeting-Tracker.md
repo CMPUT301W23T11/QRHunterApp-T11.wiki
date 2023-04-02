@@ -140,7 +140,7 @@ Type issue here
 | Afra | |
 | Daniel | |
 | Sarah | | 
-| Josh | |
+| Josh | Wrote a function to calculate the distance between 2 points on earth and return if within or outside an input distance threshold |
 
 ### Issues to discuss in upcoming meeting:
 Type issue here
@@ -164,4 +164,4 @@ Type issue here
 | Afra | |
 | Daniel | |
 | Sarah | | 
-| Josh | |
+| Josh | Adjusted AddQR function to find if hash already exists in db qrcollection and compare distance between each match and the fresh scan to see if it should be treated as an equal case, wrote unit tests for all methods in User and Comment classes, add getter/setter tests for QRCode and updated facelist tests to reflect new implementation. Also wrote unit tests for isSameLocation() in camerafragment tests.|
