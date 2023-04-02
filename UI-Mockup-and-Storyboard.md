@@ -5,8 +5,8 @@
 
 ## PP3
 Storyboard
-![StoryBoard](https://user-images.githubusercontent.com/97659683/224803205-2716fdf5-797e-4929-a1b9-4161cb6e1076.png)
 
+![storyboard](https://user-images.githubusercontent.com/90178749/229385851-474c52f1-9053-40c8-937f-d8b901d4915a.png)
 
 Screen UI Mockup
 ![UI Mockup](https://user-images.githubusercontent.com/97659683/224789748-55bc6eea-28fd-434c-a9c2-9f9f786708d8.png)
