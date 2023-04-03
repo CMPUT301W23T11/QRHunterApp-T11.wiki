@@ -139,7 +139,7 @@ Type issue here
 | Aidan | UI improvements.|
 | Afra | |
 | Daniel | Created custom markers and made the markers show on map, able to click and view markers on map.|
-| Sarah | | 
+| Sarah | Photos are scrollable on qr view, edits to addQR, some QRView changes| 
 | Josh | Wrote a function to calculate the distance between 2 points on earth and return if within or outside an input distance threshold |
 
 ### Issues to discuss in upcoming meeting:
@@ -163,5 +163,5 @@ Type issue here
 | Aidan | UI improvements. |
 | Afra | |
 | Daniel | |
-| Sarah |edits to facelist, intent tests, addQR rework | 
+| Sarah |edits to facelist, intent tests, addQR rework| 
 | Josh | Adjusted AddQR function to find if hash already exists in db qrcollection and compare distance between each match and the fresh scan to see if it should be treated as an equal case. 
