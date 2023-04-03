@@ -9,6 +9,7 @@
 | 03/16/2023 | Met with Mason and demoed our project |
 | 03/23/2023 | Met with Mason and discussed progress |
 | 03/27/2023 | Had a small meeting on discord to discuss what needs to be finished |
+| 03/30/2023 | Had our last meeting with Mason to discuss the finishing touches to be added |
 
 
 ***
