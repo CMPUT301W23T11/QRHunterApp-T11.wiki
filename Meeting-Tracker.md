@@ -116,7 +116,7 @@ Type issue here
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina | Added users stats, and fixed small bugs. Edited the storyboard & UI mockup and UML - created a search fragment for future use|
-| Aidan | |
+| Aidan | Added image re-sizing for photos uploaded to Firestore.|
 | Afra | |
 | Daniel | Added searchbar for searching QR codes/locations, fixed permission bugs, part of the uml & javadoc comments|
 | Sarah | Made Profile tests (delete test fails always for unknown reason), helped Afra with profile Recyclerview, connected QR view dialog to item click in recyclerview, added comments in QR view, saved photo now displays in qr View, edited calculatePoints() and uniqueName() methods in qrCode, added javadoc comments.| 
@@ -136,7 +136,7 @@ Type issue here
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina | Updated users stats to work with new database structure, added search functionality to search fragment. |
-| Aidan | |
+| Aidan | UI improvements.|
 | Afra | |
 | Daniel | Created custom markers and made the markers show on map, able to click and view markers on map.|
 | Sarah | | 
@@ -160,7 +160,7 @@ Type issue here
 | Member Name | Description of progress made this week |
 | ------------- | ------------- |
 | Kristina | updated search to have working autocomplete, and edited settings to validate inputted email and add lowercase display names to the database |
-| Aidan | |
+| Aidan | UI improvements. |
 | Afra | |
 | Daniel | |
 | Sarah | | 
