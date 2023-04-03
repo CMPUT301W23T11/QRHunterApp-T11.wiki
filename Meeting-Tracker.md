@@ -163,5 +163,5 @@ Type issue here
 | Aidan | UI improvements. |
 | Afra | |
 | Daniel | |
-| Sarah | | 
+| Sarah |edits to facelist, intent tests, addQR rework | 
 | Josh | Adjusted AddQR function to find if hash already exists in db qrcollection and compare distance between each match and the fresh scan to see if it should be treated as an equal case. 
