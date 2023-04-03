@@ -12,3 +12,9 @@ Screen UI Mockup
 ![UI Mockup](https://user-images.githubusercontent.com/97659683/224789748-55bc6eea-28fd-434c-a9c2-9f9f786708d8.png)
 
 
+## PP4
+[UI Mockup PP4](https://github.com/CMPUT301W23T11/QRHunterApp-T11/files/11134836/Component.1-1.pdf)
+
+[Storyboard PP4](https://github.com/CMPUT301W23T11/QRHunterApp-T11/files/11134838/Component.2.pdf)
+
+
